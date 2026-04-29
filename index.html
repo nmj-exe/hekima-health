@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hekima Health Clinic | Kajiado</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary: #008080; --secondary: #f4f4f4; --dark: #333; --accent: #ff6b6b; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); }
+        
+        /* Navigation */
+        nav { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,128,128,0.8), rgba(0,128,128,0.8)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1000'); 
+                background-size: cover; color: white; padding: 100px 5%; text-align: center; }
+        .btn { background: var(--accent); color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-block; margin-top: 20px; }
+
+        /* Sections */
+        section { padding: 60px 5%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: var(--secondary); padding: 20px; border-radius: 8px; text-align: center; }
+        
+        /* Contact Form */
+        form { max-width: 600px; margin: auto; display: flex; flex-direction: column; }
+        input, textarea { margin-bottom: 15px; padding: 12px; border: 1px solid #ccc; border-radius: 5px; }
+
+        /* Social Media */
+        .social-links { text-align: center; font-size: 1.5rem; }
+        .social-links a { color: var(--primary); margin: 0 10px; transition: 0.3s; }
+
+        @media (max-width: 768px) { nav ul { display: none; } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo"><i class="fas fa-heartbeat"></i> Hekima Health</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Quality Healthcare for Kajiado County</h1>
+    <p>Compassionate care for the community, right at your doorstep.</p>
+    <a href="#contact" class="btn">Book Appointment</a>
+</section>
+
+<section id="about">
+    <h2 style="text-align:center">About Our Clinic</h2>
+    <p style="text-align:center; max-width: 800px; margin: auto;">Hekima Health Clinic is a leading healthcare provider in Kajiado, dedicated to providing affordable and accessible medical services. We specialize in maternal health, outpatient care, and community wellness programs.</p>
+</section>
+
+<section id="services" style="background:#f9f9f9">
+    <h2 style="text-align:center">Our Services</h2>
+    <div class="grid">
+        <div class="card"><i class="fas fa-baby-carriage fa-2x"></i> <h3>Maternity Care</h3><p>Comprehensive prenatal and postnatal services.</p></div>
+        <div class="card"><i class="fas fa-microscope fa-2x"></i> <h3>Laboratory</h3><p>Modern diagnostic services and rapid testing.</p></div>
+        <div class="card"><i class="fas fa-pills fa-2x"></i> <h3>Pharmacy</h3><p>Fully stocked with essential medicines.</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 style="text-align:center">Get in Touch</h2>
+    <form onsubmit="alert('Thank you! We will contact you shortly.'); return false;">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number (e.g., 0712...)" pattern="[0-9]{10}" required>
+        <textarea rows="5" placeholder="How can we help?" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <div class="social-links">
+        <p>Follow Us</p>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p style="text-align:center; padding: 20px;">&copy; 2026 Hekima Health Clinic - Kajiado</p>
+</footer>
+
+</body>
+</html>
+
